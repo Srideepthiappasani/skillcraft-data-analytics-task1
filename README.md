@@ -75,7 +75,11 @@ Sample Superstore Dataset (9,994 records)
 * Dashboard\_Screenshot.png
 * README.md
 
+## Dashboard Preview
 
+[Dashboard]<img width="947" height="617" alt="Dashboard_screenshot" src="https://github.com/user-attachments/assets/3177670c-3b68-4327-963b-1e57e06a2baf" />
+
+![Dashboard](Dashboard_Screenshot.png)
 
 **Author** 
 
